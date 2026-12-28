@@ -1,5 +1,5 @@
 {% set name = "traja" %}
-{% set version = "0.2.13" %}
+{% set version = "25.0.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/traja-team/traja/archive/v{{ version }}.tar.gz
-  sha256: 2a085ec8a25d6840a0914a5bfd68af29ab3785b487c2c9f3e2842a2591b2ad5e
+  sha256: ebe4bab618f98a07fcec69e92ce8592ea9d4002f0eaa6f336e8702622395c90e
 
 build:
   number: 0
